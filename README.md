@@ -8,6 +8,8 @@
 
 A full-stack, microservices-based **Wealth & Portfolio Management** web application. Clients can register and sign in with JWT authentication, create investment portfolios, record buy/sell transactions with domain validation, and monitor live valuation, average cost-basis P&L, asset allocation, and performance charts.
 
+- **Live Frontend (Vercel)**: https://frontend-swart-theta-15.vercel.app
+
 ![PortfolioTrack Dashboard](docs/dashboard-screenshot.png)
 
 ---
