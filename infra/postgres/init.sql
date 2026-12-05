@@ -1,0 +1,2 @@
+CREATE DATABASE auth_db;
+CREATE DATABASE portfolio_db;
